@@ -1,0 +1,13 @@
+{
+  "epochs": 80,
+  "slowest_convergence_epoch": 47,
+  "safety_margin": 1.5,
+  "rule": "max over the five pilot configurations of the first epoch at which the 5-epoch moving average of seed-averaged validation MSE comes within 1% of its own best value, times a 1.5 safety margin, rounded up to a multiple of 10 and capped at 100",
+  "per_config_convergence_epoch": {
+    "lr=0.0005,bs=128,h=16": 47,
+    "lr=0.0005,bs=32,h=128": 25,
+    "lr=0.001,bs=64,h=64": 36,
+    "lr=0.01,bs=128,h=16": 13,
+    "lr=0.01,bs=32,h=128": 25
+  }
+}

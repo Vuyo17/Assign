@@ -1,0 +1,45 @@
+{
+  "q1_optimum": {
+    "lr": 0.001,
+    "batch_size": 128,
+    "hidden_size": 32
+  },
+  "configs": [
+    {
+      "lr": 0.0005,
+      "batch_size": 32,
+      "hidden_size": 16,
+      "rationale": "best Q1 configuration at batch size 32 (val RMSE 5.731 mph)"
+    },
+    {
+      "lr": 0.001,
+      "batch_size": 64,
+      "hidden_size": 16,
+      "rationale": "best Q1 configuration at batch size 64 (val RMSE 5.730 mph)"
+    },
+    {
+      "lr": 0.001,
+      "batch_size": 128,
+      "hidden_size": 32,
+      "rationale": "best Q1 configuration at batch size 128 (val RMSE 5.724 mph)"
+    },
+    {
+      "lr": 0.0005,
+      "batch_size": 128,
+      "hidden_size": 32,
+      "rationale": "Q1 optimum with learning rate one grid step lower"
+    },
+    {
+      "lr": 0.005,
+      "batch_size": 128,
+      "hidden_size": 32,
+      "rationale": "Q1 optimum with learning rate one grid step higher"
+    },
+    {
+      "lr": 0.001,
+      "batch_size": 128,
+      "hidden_size": 64,
+      "rationale": "Q1 optimum with hidden nodes one grid step higher"
+    }
+  ]
+}
